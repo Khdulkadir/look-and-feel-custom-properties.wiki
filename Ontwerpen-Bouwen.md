@@ -10,7 +10,7 @@ Ik heb door middel van comments in html en css de structuur van de code verduide
 
 ## Dont Repeat Yourself (DRY)
 
-Doormiddel van custom properties is het mogelijk om code minder vaak te herhalen. Ik heb custom properties gemaakt voor fonts, kleuren element spacing en borders:
+Doormiddel van custom properties is het mogelijk om code minder vaak te herhalen. Ik heb custom properties gemaakt voor fonts, kleuren element spacing en borders. Deze zijn geplaatst in de **root**:
 https://github.com/Khdulkadir/look-and-feel-custom-properties/blob/eb7c397ad1e28e753c298e58b800b9799e3fbfb3/styles/main.css#L16-L29
 
 Deze variabelen heb ik gebruikt op plekke waar ze van toepassing zijn:
